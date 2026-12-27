@@ -1,43 +1,8 @@
 ###> JetBrains ###
-# User-specific stuff
-.idea/**/workspace.xml
-.idea/**/tasks.xml
-.idea/**/usage.statistics.xml
-.idea/**/dictionaries
-.idea/**/shelf
-
-# AWS User-specific
-.idea/**/aws.xml
-
-# Generated files
-.idea/**/contentModel.xml
-
-# Sensitive or high-churn files
-.idea/**/dataSources/
-.idea/**/dataSources.ids
-.idea/**/dataSources.local.xml
-.idea/**/sqlDataSources.xml
-.idea/**/dynamic.xml
-.idea/**/uiDesigner.xml
-.idea/**/dbnavigator.xml
-.idea/**/deployment.xml
-.idea/**/webServers.xml
-.idea/**/sshConfigs.xml
-
-# Mongo Explorer plugin
-.idea/**/mongoSettings.xml
-
-# Editor-based Rest Client
-.idea/httpRequests
-
-# Local plugin state
-.idea/caches/
-.idea/sonarlint/
-.idea/**/copilot.data.migration.*.xml
-
-# Machine-specific / high-churn (vendor include paths, module file)
-.idea/php.xml
-.idea/*.iml
+.idea/
+*.iml
+*.ipr
+*.iws
 ###< JetBrains ###
 build/
 composer.lock
